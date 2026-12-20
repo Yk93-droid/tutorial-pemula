@@ -126,3 +126,39 @@ Buka https://investor.id sekarang, cek:
 - Berita apa yang paling atas? Itu yang lagi ngaruh ke IHSG hari ini.
 
 Tulis jawabannya di buku catatanmu.
+
+
+---
+
+# Dividen Itu Apa? Kenapa BNI Bagi-bagi Duit?
+
+Kemarin di Investor.id ada berita:
+"Dividen BNI (BBNI) Potensi Yield 10,5%"
+
+Banyak pemula bingung, "Dividen itu apa? Kok BNI bagi-bagi duit? Saya dapat juga?"
+
+Yuk bedah pakai bahasa warung.
+
+## Dividen Itu Apa? Pakai Bahasa Warung
+
+Bayangin kamu patungan buka warung sama temenmu.
+
+Warungnya untung Rp 10 juta sebulan.
+
+Terus untungnya dibagi-bagi sesuai siapa yang modalin paling banyak. Nah, bagi-bagi untung warung itu namanya **DIVIDEN**.
+
+Di saham, sama persis:
+- **Warungnya** = Perusahaan, contohnya BNI
+- **Kamu** = Pemegang saham, karena kamu beli saham BNI
+- **Untungnya** = Dibagi ke kamu, namanya dividen
+
+Jadi BNI bagi-bagi duit karena BNI untung, dan kamu ikut punya BNI lewat sahamnya.
+
+## Terus Yield 10,5% Itu Apa?
+
+Ini yang paling sering bikin pemula salah paham.
+
+**Yield 10,5% artinya:**
+Kalau kamu punya saham BNI senilai Rp 1.000.000, dalam setahun kamu berpotensi dapat dividen sekitar Rp 105.000 (sebelum pajak).
+
+Rumus gampangnya:
