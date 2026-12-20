@@ -61,3 +61,68 @@ Coba buka https://investor.id, cari 1 berita saham, lalu jawab di buku catatanmu
 - Investor.id - Dividen BNI, Denda BEI, Harga Batu Bara
 - Belajarnet - Belajar Coding & Teknologi dari Nol
 - 🌐 https://yk93-droid.github.io/belajarnet
+
+
+---
+
+# Apa Itu IHSG? Dijelasin Pakai Bahasa Warung
+
+Kalau kamu buka Investor.id, pasti sering lihat tulisan:
+"IHSG naik", "IHSG turun", "IHSG ditutup melemah".
+
+Banyak pemula langsung pusing. Padahal IHSG itu gampang banget.
+
+## IHSG Itu Apa? Pakai Bahasa Warung
+
+Bayangin ada 1 warung besar namanya **Warung Indonesia**.
+
+Di dalam warung itu ada 900+ dagangan: ada BNI (BBNI), ada Telkom (TLKM), ada tambang batu bara, ada toko mie, ada semua.
+
+**IHSG = Nilai rata-rata semua dagangan di warung itu.**
+
+- Kalau kebanyakan dagangan laku & harganya naik = **IHSG NAIK** (warna hijau)
+- Kalau kebanyakan dagangan sepi & harganya turun = **IHSG TURUN** (warna merah)
+
+Sesimpel itu.
+
+## Kenapa IHSG Naik Turun Tiap Hari?
+
+Karena harga dagangannya berubah tiap detik, kayak harga cabai di pasar.
+
+Contoh dari berita kemarin:
+- Harga batu bara naik sampai US$ 160 = saham tambang batu bara ikut naik = bisa bikin IHSG ikut naik.
+- Ada 43 perusahaan telat lapor keuangan & kena denda BEI = bikin investor ragu = bisa bikin IHSG ketahan.
+
+Jadi IHSG itu cerminan mood pasar hari itu. Lagi seneng atau lagi takut.
+
+## 3 Kesalahan Pemula Soal IHSG
+
+**1. IHSG Hijau = Semua Saham Pasti Naik?**
+SALAH. IHSG itu rata-rata. IHSG bisa hijau, tapi saham kamu bisa aja merah. Kayak warung rame, tapi dagangan kamu sendiri sepi.
+
+**2. IHSG Merah = Langsung Jual Semua?**
+SALAH. Panik itu musuh utama pemula. Tugas pemula bukan panik, tapi belajar kenapa merahnya.
+
+**3. Harus Nunggu IHSG Bagus Baru Belajar?**
+SALAH. Belajar itu kapan aja. Justru pas IHSG merah, itu waktu terbaik buat belajar baca berita.
+
+## Rumus Belajarnet Buat Baca IHSG
+
+Tiap pagi, buka Investor.id, jawab 3 pertanyaan ini:
+
+1.  **IHSG hari ini warna apa?** Hijau atau merah?
+2.  **Kenapa?** Berita apa yang bikin naik / turun?
+3.  **Sektor apa yang paling ngaruh?** Bank? Tambang? Atau yang lain?
+
+Kalau kamu bisa jawab 3 itu tiap hari selama 7 hari, kamu udah lebih pinter dari 90% pemula yang cuma ikut-ikutan beli.
+
+> Aturan Belajarnet: Jangan kejar IHSG, kejar pahamnya dulu. Kalau udah paham, cuan ngikutin.
+
+## Latihan Hari Ini
+
+Buka https://investor.id sekarang, cek:
+- IHSG hari ini berapa?
+- Naik atau turun dari kemarin?
+- Berita apa yang paling atas? Itu yang lagi ngaruh ke IHSG hari ini.
+
+Tulis jawabannya di buku catatanmu.
