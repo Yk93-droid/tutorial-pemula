@@ -269,3 +269,45 @@ Tulis jawabannya di catatanmu.
 - Bloomberg Technoz - IHSG Berakhir Stagnan (21 Des 2026)
 - Belajarnet - Belajar Coding & Teknologi dari Nol
 - 🌐 https://yk93-droid.github.io/belajarnet
+
+
+---
+
+# Kenapa 43 Perusahaan Kena Denda BEI Rp 50 Juta? Pelajaran Buat Pemula
+
+Ada berita yang kelihatannya sepele, tapi penting banget buat pemula:
+"BEI beri Peringatan Tertulis II + denda Rp 50 juta ke 43 emiten yang belum lapor keuangan interim per 30 September 2026"
+
+Banyak pemula mikir, "Ah, cuma telat lapor doang, apa pentingnya buat saya?"
+
+Padahal ini tanda bahaya yang paling gampang dibaca pemula.
+
+## Laporan Keuangan Itu Apa? Pakai Bahasa Warung
+
+Bayangin kamu punya warung, terus kamu pinjem modal dari banyak orang.
+
+Tiap 3 bulan, kamu HARUS lapor ke yang modalin:
+- Bulan ini untung berapa?
+- Utangnya berapa?
+- Kasnya sisa berapa?
+
+Kalau kamu nggak lapor-lapor, yang modalin pasti curiga: "Jangan-jangan warungnya lagi bermasalah, makanya nggak berani lapor?"
+
+Nah, di saham, sama persis:
+- **Warungnya** = Perusahaan yang sahamnya dijual di bursa (namanya emiten)
+- **Yang modalin** = Kamu, investor yang beli sahamnya
+- **Laporannya** = Laporan Keuangan
+- **Yang ngatur** = BEI (Bursa Efek Indonesia), kayak RT-nya pasar saham
+
+Aturannya: Tiap 3 bulan harus lapor. Yang kemarin telat itu laporan per 30 September 2026.
+
+## Kenapa BEI Sampai Ngasih Denda?
+
+BEI itu bukan cuma tempat jual beli saham, tapi juga wasitnya.
+
+Kalau ada perusahaan yang nggak nurut aturan, BEI kasih hukuman bertahap, kayak kartu di sepak bola:
+
+**Tahap 1: Peringatan Tertulis I**
+Kayak kartu kuning pertama. "Eh, kamu telat lapor nih, tolong segera lapor."
+
+**Tahap 2
