@@ -9,7 +9,7 @@ Belajar saham dari nol, pakai bahasa warung. Tanpa ribet, tanpa istilah yang bik
 3. [Dividen Itu Apa? Kenapa BNI Bagi-bagi Duit?](#dividen-itu-apa-kenapa-bni-bagi-bagi-duit)
 4. [Kenapa 14 Saham Ditendang dari Indeks FTSE?](#kenapa-14-saham-ditendang-dari-indeks-ftse-pelajaran-buat-pemula)
 5. [Kenapa 43 Perusahaan Kena Denda BEI Rp 50 Juta?](#kenapa-43-perusahaan-kena-denda-bei-rp-50-juta-pelajaran-buat-pemula)
-
+6. [Cara Buka Rekening Saham Pertama Kali (Tanpa Ribet)](#cara-buka-rekening-saham-pertama-kali-tanpa-ribet)
 > Aturan Belajarnet: Jangan kejar cuan, kejar pahamnya dulu. Kalau udah paham, cuan ngikutin.
 
 ---
