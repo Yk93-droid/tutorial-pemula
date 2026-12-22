@@ -376,3 +376,50 @@ Transfer duit dari bank kamu ke nomor RDN kamu. Minimalnya biasanya Rp 100.000, 
 INGAT: Jangan langsung all-in! Top up secukupnya buat belajar dulu.
 
 ## Ber
+Ya, Rp 10.000 aja udah bisa beli saham!
+
+Tapi Belajarnet nggak saranin langsung beli cuma karena murah. Beli karena kamu paham perusahaannya (ingat Artikel 1-5 kemarin).
+
+Buat belajar awal, modal Rp 100.000 - Rp 500.000 itu udah cukup banget. Tujuannya bukan cuan dulu, tapi belajar cara beli, cara jual, cara baca portfolio.
+
+## 3 Kesalahan Pemula Pas Buka Rekening
+
+**1. Langsung Top Up Gede Karena FOMO**
+Baru buka rekening, langsung transfer Rp 5 juta, langsung beli saham yang lagi viral di TikTok. Ini cara paling cepet buat rugi.
+Aturan Belajarnet: Minggu pertama, top up kecil aja. Belajar pencet tombol beli & jual dulu.
+
+**2. Pilih Sekuritas Karena Bonus / Hadiah**
+Ada yang nawarin bonus Rp 50.000 kalau daftar, terus kamu daftar. Padahal aplikasinya susah, fee-nya mahal.
+Pilih sekuritas itu kayak pilih pasangan, buat jangka panjang. Jangan cuma karena bonus di awal.
+
+**3. Pinjem Duit Buat Top Up**
+Ini yang paling bahaya. Jangan pernah pakai uang pinjaman, uang kos, uang kuliah, atau uang kebutuhan pokok buat beli saham.
+Rumusnya: Pakai uang dingin. Uang yang kalau hilang 50% pun kamu masih bisa tidur nyenyak.
+
+## Rumus Belajarnet Sebelum Beli Saham Pertama
+
+Sebelum pencet tombol BELI pertama kali, jawab 3 pertanyaan ini:
+
+1.  **Perusahaan apa yang saya beli?** Bisa jelasin jualan apa dalam 1 kalimat?
+2.  **Kenapa saya beli ini?** Karena paham, atau karena ikut-ikutan?
+3.  **Kalau besok turun 10%, saya ngapain?** Kalau jawabannya panik dan jual, berarti modalnya kebanyakan atau belum paham.
+
+Kalau 3 ini udah bisa dijawab, baru boleh beli.
+
+> Aturan Belajarnet: Buka rekening itu gampang. Yang susah itu tahan nafsu buat nggak langsung beli semua. Belajar dulu, beli belakangan.
+
+## Latihan Hari Ini
+
+- Download 2 aplikasi sekuritas, bandingin mana yang tampilannya paling gampang dipahami.
+- Cek fee beli & fee jualnya berapa. Biasanya 0,15% - 0,25% buat beli, 0,25% - 0,35% buat jual.
+- Tulis di catatanmu: Sekuritas mana yang mau kamu pakai, dan kenapa?
+
+Jangan top up dulu kalau belum yakin. Nonton & bandingin dulu aja.
+
+---
+
+**Sumber:**
+- BEI - Panduan Membuka Rekening Saham
+- OJK - Daftar Sekuritas Terdaftar
+- Belajarnet - Belajar Coding & Teknologi dari Nol
+- 🌐 https://yk93-droid.github.io/belajarnet
