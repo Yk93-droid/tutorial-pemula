@@ -162,3 +162,110 @@ Ini yang paling sering bikin pemula salah paham.
 Kalau kamu punya saham BNI senilai Rp 1.000.000, dalam setahun kamu berpotensi dapat dividen sekitar Rp 105.000 (sebelum pajak).
 
 Rumus gampangnya:
+
+
+---
+
+# Kenapa 14 Saham Ditendang dari Indeks FTSE? Pelajaran Buat Pemula
+
+Kemarin ada berita yang bikin heboh:
+"14 saham Indonesia ditendang dari indeks FTSE Russell dan S&P Dow Jones"
+
+Banyak pemula bingung, "Ditendang itu apa? Emang saham bisa ditendang? Terus saham saya gimana?"
+
+Yuk bedah pakai bahasa warung.
+
+## Indeks Itu Apa? Pakai Bahasa Warung
+
+Bayangin ada daftar **"100 Warung Terbaik di Indonesia"** yang dibikin sama orang luar negeri.
+
+Kalau warung kamu masuk daftar itu, banyak turis asing datang, beli, warung kamu makin rame.
+
+Kalau warung kamu keluar dari daftar itu, turis asing pada cabut, warung kamu jadi sepi.
+
+Nah, di saham:
+- **Daftar warung terbaik** = Indeks, contohnya FTSE, S&P, MSCI, LQ45
+- **Turis asing** = Dana asing / investor luar negeri
+- **Ditendang** = Dikeluarkan dari daftar indeks itu
+
+Jadi 14 saham Indonesia itu bukan bangkrut, tapi dikeluarkan dari daftar indeks global. Contohnya BRIS, MTEL, TBIG.
+
+## Kenapa Bisa Ditendang? Karena HSC
+
+Alasannya ditulis: **HSC = High Shareholding Concentration.**
+
+Bahasa warungnya gini:
+
+Bayangin ada warung yang sahamnya 90% dipegang sama 1 orang aja. Yang dijual bebas di pasar cuma 10%.
+
+Warung kayak gini dianggap nggak sehat buat dimasukin ke daftar warung terbaik. Kenapa?
+
+1.  **Harganya gampang digoreng.** Karena barangnya dikit yang beredar, harganya gampang naik turun nggak wajar.
+2.  **Susah beli / jual.** Kalau kamu mau beli banyak, nggak ada yang jual. Kalau mau jual, nggak ada yang beli.
+3.  **Nggak transparan.** Kalau 1 orang yang pegang semua, dia bisa atur-atur sendiri.
+
+Makanya FTSE bilang: "Maaf, saham yang kayak gini kami keluarkan dulu dari daftar."
+
+Ini berlaku mulai Senin, 21 Desember 2026.
+
+## Terus Efeknya Apa Buat Harga Saham?
+
+Ini yang penting buat pemula.
+
+Kalau saham keluar dari indeks, biasanya dana asing yang ngikutin indeks itu **terpaksa jual** saham tersebut. Bukan karena mereka benci, tapi karena aturan mereka: "Kalau nggak ada di daftar, kami nggak boleh pegang."
+
+Akibatnya:
+- Banyak yang jual barengan = harga bisa turun
+- Bukan karena perusahaannya jelek, tapi karena aturan indeks
+
+Kebalikannya juga ada. Kalau saham MASUK indeks, dana asing terpaksa beli, harga bisa naik.
+
+Ini namanya efek **passive fund**.
+
+## Hubungannya Sama IHSG Kemarin?
+
+Senin kemarin, 21 Desember 2026, IHSG cuma naik 0,01% ke 5.191,83. Kelihatannya datar, tapi di dalamnya:
+- 262 saham naik
+- 389 saham turun
+- 295 saham diam aja
+
+Ini contoh nyata dari Artikel ke-2 kamu! IHSG hijau tipis bukan berarti semua saham naik. Ada saham yang turun karena ditendang dari indeks, ada yang naik karena bagi dividen, dan seterusnya.
+
+Jangan cuma lihat IHSG-nya aja, lihat isinya.
+
+## 3 Kesalahan Pemula Soal Berita Ini
+
+**1. "Saham Ditendang = Perusahaan Bangkrut, Jual Sekarang!"**
+SALAH. Ditendang dari indeks bukan berarti bangkrut. Perusahaan-nya masih jalan, masih untung. Yang berubah cuma statusnya di daftar indeks global.
+
+**2. "Mumpung Turun, Langsung Beli Banyak!"**
+SALAH juga. Jangan beli cuma karena turun. Cek dulu: Kenapa turun? Karena ditendang indeks? Atau karena perusahaannya memang lagi bermasalah? Beda penyebab, beda cara nyikapinnya.
+
+**3. "Ah, Ini Urusan Investor Asing, Bukan Urusan Saya"**
+SALAH. Ini urusan kamu juga. Karena kalau dana asing jual besar-besaran, harga saham yang kamu pegang bisa ikut ketarik turun, walaupun kamu nggak ngapa-ngapain.
+
+## Rumus Belajarnet Buat Baca Berita Indeks
+
+Kalau ketemu berita "Saham X Keluar / Masuk Indeks", jawab 3 pertanyaan ini:
+
+1.  **Indeks apa?** FTSE? S&P? MSCI? LQ45? Makin gede indeksnya, makin gede efeknya.
+2.  **Kenapa keluar / masuk?** Karena HSC? Karena laporan keuangan telat? Atau karena kinerjanya bagus?
+3.  **Saya pegang sahamnya atau nggak?** Kalau nggak pegang, cukup paham aja, jangan ikut-ikutan panik atau FOMO.
+
+> Aturan Belajarnet: Jangan panik karena judul berita. Baca dulu alasannya. Ditendang dari indeks itu bukan kiamat, tapi peringatan buat lebih hati-hati.
+
+## Latihan Hari Ini
+
+Buka https://investor.id atau https://www.cnbcindonesia.com, cari:
+- Dari 14 saham yang keluar itu, ada 3 yang disebut: BRIS, MTEL, TBIG. Coba cari 3 lagi yang lain.
+- Harga BRIS / MTEL / TBIG hari ini naik atau turun dari kemarin?
+
+Tulis jawabannya di catatanmu.
+
+---
+
+**Sumber:**
+- CNBC Indonesia - 14 Saham RI Ditendang dari FTSE Russell dan S&P Dow Jones Indices (21 Des 2026)
+- Bloomberg Technoz - IHSG Berakhir Stagnan (21 Des 2026)
+- Belajarnet - Belajar Coding & Teknologi dari Nol
+- 🌐 https://yk93-droid.github.io/belajarnet
