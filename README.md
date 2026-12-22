@@ -327,3 +327,52 @@ Kalau ada perusahaan yang nggak nurut aturan, BEI kasih hukuman bertahap, kayak 
 Kayak kartu kuning pertama. "Eh, kamu telat lapor nih, tolong segera lapor."
 
 **Tahap 2
+
+---
+
+# Cara Buka Rekening Saham Pertama Kali (Tanpa Ribet)
+
+Setelah baca 5 artikel kemarin, banyak pemula nanya:
+"Terus cara mulai beli sahamnya gimana? Harus ke bursa? Harus punya duit gede?"
+
+Jawabannya: Nggak. Sekarang buka rekening saham itu semudah buka rekening bank online. Bisa dari HP, nggak perlu datang ke mana-mana.
+
+## Rekening Saham Itu Apa? Pakai Bahasa Warung
+
+Bayangin mau belanja di pasar saham.
+
+Kamu nggak bisa langsung masuk dan beli. Kamu harus lewat **perantara** yang namanya Sekuritas / Broker.
+
+Nah, biar bisa lewat perantara itu, kamu harus punya **Rekening Dana Nasabah (RDN)** + **Akun Saham**.
+
+Bahasa warungnya:
+- **Sekuritas** = Agen / calo resmi yang dibolehin BEI buat jual beliin saham
+- **RDN** = Dompet khusus buat beli saham, pisah dari rekening bank biasa kamu
+- **Akun Saham** = Akun buat nyimpen saham yang udah kamu beli
+
+Jadi alurnya: Duit dari Bank -> Masuk ke RDN -> Dipakai beli saham lewat aplikasi Sekuritas.
+
+## 5 Langkah Buka Rekening Saham
+
+**1. Pilih Sekuritasnya Dulu**
+Ini kayak pilih bank. Pilih yang udah terdaftar di OJK & BEI, aplikasinya enak, dan fee-nya jelas.
+Contoh yang sering dipakai pemula: BNI Sekuritas, Mandiri Sekuritas, BRI Danareksa Sekuritas, Stockbit Sekuritas, Ajaib Sekuritas, dll.
+Tips Belajarnet: Jangan pilih karena ada yang ngasih rekomendasi saham tiap hari. Pilih karena aplikasinya gampang dan aman.
+
+**2. Siapin KTP + Selfie + Rekening Bank**
+Syaratnya cuma 3 itu. KTP buat verifikasi, selfie buat mastiin itu beneran kamu, rekening bank buat nyambungin ke RDN.
+Nggak perlu slip gaji, nggak perlu NPWP buat mulai (NPWP bisa nyusul).
+
+**3. Daftar Online di Aplikasi, 10-15 Menit**
+Download aplikasinya, isi data, upload KTP, selfie, tanda tangan digital. Udah.
+Nggak perlu ke kantor, nggak perlu ketemu sales.
+
+**4. Tunggu Verifikasi 1-2 Hari Kerja**
+Pihak sekuritas bakal cek data kamu. Kalau lolos, kamu dapat email: "Selamat, RDN kamu sudah aktif!"
+Di tahap ini banyak pemula yang nggak sabar. Sabar ya, ini standar.
+
+**5. Top Up RDN, Baru Bisa Beli**
+Transfer duit dari bank kamu ke nomor RDN kamu. Minimalnya biasanya Rp 100.000, ada yang bisa Rp 10.000.
+INGAT: Jangan langsung all-in! Top up secukupnya buat belajar dulu.
+
+## Ber
