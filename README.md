@@ -1,3 +1,19 @@
+# 📚 Tutorial Pemula Saham - Belajarnet
+
+Belajar saham dari nol, pakai bahasa warung. Tanpa ribet, tanpa istilah yang bikin pusing.
+
+### Daftar Isi
+
+1. [Cara Baca Berita Saham Buat Pemula](#cara-baca-berita-saham-buat-pemula)
+2. [Apa Itu IHSG? Dijelasin Pakai Bahasa Warung](#apa-itu-ihsg-dijelasin-pakai-bahasa-warung)
+3. [Dividen Itu Apa? Kenapa BNI Bagi-bagi Duit?](#dividen-itu-apa-kenapa-bni-bagi-bagi-duit)
+4. [Kenapa 14 Saham Ditendang dari Indeks FTSE?](#kenapa-14-saham-ditendang-dari-indeks-ftse-pelajaran-buat-pemula)
+5. [Kenapa 43 Perusahaan Kena Denda BEI Rp 50 Juta?](#kenapa-43-perusahaan-kena-denda-bei-rp-50-juta-pelajaran-buat-pemula)
+
+> Aturan Belajarnet: Jangan kejar cuan, kejar pahamnya dulu. Kalau udah paham, cuan ngikutin.
+
+---
+
 # Cara Baca Berita Saham Buat Pemula (Biar Nggak Panik)
 
 Banyak pemula takut baca berita saham karena bahasanya ribet.
