@@ -423,3 +423,16 @@ Jangan top up dulu kalau belum yakin. Nonton & bandingin dulu aja.
 - OJK - Daftar Sekuritas Terdaftar
 - Belajarnet - Belajar Coding & Teknologi dari Nol
 - 🌐 https://yk93-droid.github.io/belajarnet
+<article>
+<h2>7. BBRI Bagi Dividen Rp140, Apa Itu Cum Date?</h2>
+<p>Akhir tahun ini ada kabar yang ramai dibicarakan investor: BBRI membagikan dividen Rp140 per saham, dan BMRI Rp129 per saham. Batas terakhirnya tanggal 30 Desember 2026.</p>
+<p>Buat pemula, ada dua istilah yang wajib paham dulu:</p>
+<p><b>Cum date</b> artinya hari terakhir kamu beli sahamnya kalau mau ikut dapat dividen. Lewat dari tanggal itu, sudah tidak dapat.</p>
+<p><b>Ex date</b> artinya hari pertama sahamnya diperdagangkan tanpa hak dividen. Biasanya di hari ini harga saham turun kira-kira sebesar dividennya. Jadi dividen itu bukan uang gratis ya.</p>
+<p>Contoh hitungannya gampang. 1 lot itu 100 lembar.</p>
+<p>Kalau punya 1 lot BBRI: 100 x Rp140 = Rp14.000 sebelum pajak.<br>
+Kalau punya 1 lot BMRI: 100 x Rp129 = Rp12.900 sebelum pajak.</p>
+<p>Uangnya tidak langsung masuk hari itu juga. Untuk BBRI dan BMRI kali ini, dividennya dibayar tanggal 15 Januari 2027, langsung masuk ke RDN kamu.</p>
+<p>Pesan buat pemula: jangan beli saham cuma karena ngejar dividen. Pahami dulu perusahaannya, karena setelah ex date harganya bisa turun. Dividen itu bonus dari perusahaan yang sehat, bukan tujuan satu-satunya.</p>
+<p><i>Artikel ini untuk belajar, bukan ajakan beli atau jual saham.</i></p>
+</article>
