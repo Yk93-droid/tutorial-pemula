@@ -597,3 +597,56 @@ Tulis di catatanmu.
 - IDX.co.id - Indeks Harga Saham Gabungan
 - Belajarnet - Belajar dari Nol
 - 🌐 https://yk93-droid.github.io/tutorial-pemula/
+
+---
+
+# Cara Baca Laporan Keuangan 5 Menit, Cuma Lihat 3 Angka
+
+Pemula takut sama laporan keuangan.
+Isinya tabel semua, angkanya miliaran, bahasanya ribet.
+
+Padahal buat pemula, kamu cuma perlu lihat **3 angka** dulu.
+
+Yuk bedah pakai bahasa warung.
+
+## Laporan Keuangan Itu Apa?
+
+Bayangin warung wajib bikin rapor tiap 3 bulan.
+
+Rapornya jawab 3 pertanyaan:
+1. Warungnya jualan laku nggak?
+2. Warungnya untung nggak?
+3. Warungnya punya utang gede nggak?
+
+Udah, itu aja. Nggak usah baca 100 halaman.
+
+## Angka 1: Pendapatan (Jualan Laku Nggak?)
+
+Ini total duit dari jualan.
+
+Contoh warung mie:
+Bulan ini jualan dapat Rp 10 juta. Itu pendapatannya.
+
+Yang bagus: **Pendapatan naik dari tahun ke tahun.**
+Artinya pembelinya makin banyak.
+
+Yang bahaya: Pendapatan turun terus 2-3 tahun. Artinya warungnya makin sepi.
+
+## Angka 2: Laba Bersih (Untung Nggak?)
+
+Pendapatan gede belum tentu untung.
+
+Warung jualan Rp 10 juta, tapi bayar sewa, gaji, bahan habis Rp 9 juta. Sisa untungnya Rp 1 juta. Itu **laba bersih**.
+
+Yang bagus: **Laba bersih positif dan naik.**
+Artinya warungnya beneran menghasilkan duit.
+
+Yang bahaya: Pendapatan naik, tapi laba turun terus. Artinya biayanya boros.
+
+## Angka 3: Utang (Punya Utang Gede Nggak?)
+
+Warung boleh utang buat modal, itu normal.
+
+Yang bahaya kalau utangnya jauh lebih gede dari untungnya.
+
+Rumus gampangnya:
