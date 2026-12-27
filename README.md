@@ -650,3 +650,59 @@ Warung boleh utang buat modal, itu normal.
 Yang bahaya kalau utangnya jauh lebih gede dari untungnya.
 
 Rumus gampangnya:
+
+Contoh: Untung setahun Rp 1 juta, utangnya Rp 10 juta. Itu berat, 10 tahun baru lunas kalau untungnya segitu terus.
+
+## Contoh Baca Cepat 5 Menit
+
+Kamu cek perusahaan A:
+- Pendapatan: Naik 3 tahun berturut-turut ✅
+- Laba bersih: Naik, selalu positif ✅
+- Utang: Kecil, masih masuk akal ✅
+
+Kesimpulan: Warung sehat. Layak dipelajari lebih lanjut.
+
+Perusahaan B:
+- Pendapatan: Turun terus ❌
+- Laba bersih: Tahun ini rugi ❌
+- Utang: Gede banget ❌
+
+Kesimpulan: Warung sakit. Pemula jangan sentuh dulu, biarpun harganya murah.
+
+## 3 Kesalahan Pemula
+
+**1. Cuma Lihat Harga Murah**
+Harga Rp 100 tapi laporan keuangannya rugi terus, itu bukan murah. Itu jebakan.
+
+**2. Cuma Lihat 1 Tahun**
+Tahun ini untung gede bisa karena kebetulan. Lihat minimal 3 tahun, stabil nggak?
+
+**3. Takut Duluan Lihat Angka Miliar**
+Jangan lihat nolnya, lihat arahnya. Naik atau turun? Itu yang penting buat pemula.
+
+## Rumus Belajarnet
+
+Sebelum beli saham apapun, jawab 3 ini:
+1. Pendapatannya naik nggak 3 tahun terakhir?
+2. Laba bersihnya positif nggak?
+3. Utangnya masuk akal nggak?
+
+Kalau 2 dari 3 jawabannya jelek, skip dulu. Masih banyak warung sehat lain.
+
+> Aturan Belajarnet: Beli saham itu beli warungnya, bukan beli harganya. Cek rapor warungnya dulu.
+
+## Latihan Hari Ini
+
+Buka https://www.idx.co.id, cari laporan keuangan BBNI, lalu jawab:
+- Pendapatannya naik atau turun?
+- Laba bersihnya berapa?
+- Menurut kamu, ini warung sehat atau sakit? Kenapa?
+
+Tulis di catatanmu, nggak usah sempurna.
+
+---
+
+**Sumber:**
+- IDX.co.id - Laporan Keuangan Emiten
+- Belajarnet - Belajar dari Nol
+- 🌐 https://yk93-droid.github.io/tutorial-pemula/
