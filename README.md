@@ -706,3 +706,30 @@ Tulis di catatanmu, nggak usah sempurna.
 - IDX.co.id - Laporan Keuangan Emiten
 - Belajarnet - Belajar dari Nol
 - 🌐 https://yk93-droid.github.io/tutorial-pemula/
+
+---
+
+# PER Itu Apa? Cara Tahu Saham Kemahalan atau Kemurahan
+
+Kamu lihat 2 saham:
+Saham A harga Rp 1.000
+Saham B harga Rp 10.000
+
+Mana yang lebih murah?
+
+Pemula jawab A. Padahal belum tentu.
+
+Buat tahu mahal-murahnya, orang saham pakai angka namanya **PER**.
+
+Yuk bedah pakai bahasa warung.
+
+## PER Itu Apa?
+
+Bayangin kamu mau beli warung.
+
+Warung A dijual Rp 100 juta, untungnya Rp 10 juta setahun.
+Warung B dijual Rp 100 juta juga, tapi untungnya Rp 20 juta setahun.
+
+Mana yang lebih murah? Warung B, karena untungnya lebih gede, balik modalnya lebih cepat.
+
+Nah PER itu hitungan balik modalnya:
