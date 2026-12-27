@@ -76,8 +76,7 @@ Coba buka https://investor.id, cari 1 berita saham, lalu jawab di buku catatanmu
 **Sumber Berita Hari Ini:**
 - Investor.id - Dividen BNI, Denda BEI, Harga Batu Bara
 - Belajarnet - Belajar Coding & Teknologi dari Nol
-- 🌐 https://yk93-droid.github.io/belajarnet
-
+- 🌐 https://yk93-droid.github.io/tutorial-pemula/
 
 ---
 
@@ -284,8 +283,7 @@ Tulis jawabannya di catatanmu.
 - CNBC Indonesia - 14 Saham RI Ditendang dari FTSE Russell dan S&P Dow Jones Indices (21 Des 2026)
 - Bloomberg Technoz - IHSG Berakhir Stagnan (21 Des 2026)
 - Belajarnet - Belajar Coding & Teknologi dari Nol
-- 🌐 https://yk93-droid.github.io/belajarnet
-
+- 🌐 https://yk93-droid.github.io/tutorial-pemula/
 
 ---
 
@@ -422,7 +420,7 @@ Jangan top up dulu kalau belum yakin. Nonton & bandingin dulu aja.
 - BEI - Panduan Membuka Rekening Saham
 - OJK - Daftar Sekuritas Terdaftar
 - Belajarnet - Belajar Coding & Teknologi dari Nol
-- 🌐 https://yk93-droid.github.io/belajarnet
+- 🌐 https://yk93-droid.github.io/tutorial-pemula/
 <article>
 <h2>7. BBRI Bagi Dividen Rp140, Apa Itu Cum Date?</h2>
 <p>Akhir tahun ini ada kabar yang ramai dibicarakan investor: BBRI membagikan dividen Rp140 per saham, dan BMRI Rp129 per saham. Batas terakhirnya tanggal 30 Desember 2026.</p>
