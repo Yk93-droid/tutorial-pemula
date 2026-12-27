@@ -512,3 +512,88 @@ Tulis di catatanmu.
 - IDX.co.id - Panduan Investor Pemula
 - Belajarnet - Belajar dari Nol
 - 🌐 https://yk93-droid.github.io/tutorial-pemula/
+
+---
+
+# IHSG Merah Hijau Itu Apa? Kenapa Semua Orang Panik?
+
+Buka berita saham, isinya selalu gini:
+"IHSG ditutup merah"
+"IHSG menguat hijau"
+
+Pemula bingung, "IHSG itu saham apa? Kok merah hijau kayak lampu lalu lintas?"
+
+Yuk bedah pakai bahasa warung.
+
+## IHSG Itu Apa?
+
+Bayangin pasar beneran isinya ratusan warung.
+
+Ada warung bank, warung mie, warung obat, warung tambang.
+
+Nah, **IHSG itu nilai rata-rata semua warung di pasar itu.**
+
+IHSG bukan saham yang bisa kamu beli langsung. IHSG itu cuma **rapor pasar** hari itu.
+
+- **IHSG Hijau / Naik** = Rata-rata warung hari ini lagi laris, harga saham banyak yang naik
+- **IHSG Merah / Turun** = Rata-rata warung hari ini lagi sepi, harga saham banyak yang turun
+
+## Contoh Biar Gampang
+
+Hari ini IHSG naik 1%.
+
+Artinya bukan semua saham naik 1%. Ada yang naik 5%, ada yang turun 2%, tapi kalau dirata-rata, hasilnya naik 1%.
+
+Kayak nilai kelas. Rata-rata kelas naik, tapi tetap ada murid yang nilainya turun.
+
+Makanya jangan heran: IHSG hijau, tapi saham kamu merah. Itu normal.
+
+## Kenapa IHSG Bisa Merah?
+
+Biasanya karena 3 hal:
+
+**1. Berita Jelek dari Luar Negeri**
+Misalnya Amerika lagi ada masalah ekonomi. Investor asing takut, mereka jualan saham di Indonesia. Pasar jadi merah.
+
+**2. Berita Jelek dari Dalam Negeri**
+Misalnya rupiah melemah, atau ada kebijakan baru yang bikin pengusaha khawatir.
+
+**3. Investor Lagi Ambil Untung**
+Kemarin-kemarin udah naik banyak, hari ini orang jualan buat ambil cuan dulu. Ini wajar, bukan kiamat.
+
+## 3 Kesalahan Pemula Soal IHSG
+
+**1. IHSG Merah = Jual Semua**
+SALAH. Merah 1 hari itu biasa. Kalau kamu jual karena panik, kamu malah rugi beneran.
+
+**2. IHSG Hijau = Beli Apa Aja Pasti Cuan**
+SALAH. Hijau hari ini belum tentu hijau besok. Tetap cek perusahaannya bagus atau nggak.
+
+**3. Ngikutin IHSG Tiap Jam**
+CAPEK SENDIRI. Pemula cukup lihat IHSG 1x sehari pas pasar tutup. Fokus belajar perusahaannya, bukan warnanya.
+
+## Rumus Belajarnet
+
+Kalau lihat berita IHSG merah, tanya 3 ini dulu:
+
+1. Merahnya berapa persen? Di bawah 1% itu masih wajar.
+2. Penyebabnya apa? Berita sesaat atau masalah besar?
+3. Saham saya perusahaannya masih untung nggak? Kalau masih, nggak usah panik.
+
+> Aturan Belajarnet: IHSG itu cuaca pasar. Hujan 1 hari bukan berarti warungmu bangkrut.
+
+## Latihan Hari Ini
+
+Buka https://www.idx.co.id, lihat IHSG hari ini, lalu jawab:
+- IHSG-nya merah atau hijau? Naik/turun berapa persen?
+- Berita penyebabnya apa?
+- Saham yang kamu pantau ikut merah/hijau atau beda sendiri?
+
+Tulis di catatanmu.
+
+---
+
+**Sumber:**
+- IDX.co.id - Indeks Harga Saham Gabungan
+- Belajarnet - Belajar dari Nol
+- 🌐 https://yk93-droid.github.io/tutorial-pemula/
