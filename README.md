@@ -436,3 +436,26 @@ Kalau punya 1 lot BMRI: 100 x Rp129 = Rp12.900 sebelum pajak.</p>
 <p>Pesan buat pemula: jangan beli saham cuma karena ngejar dividen. Pahami dulu perusahaannya, karena setelah ex date harganya bisa turun. Dividen itu bonus dari perusahaan yang sehat, bukan tujuan satu-satunya.</p>
 <p><i>Artikel ini untuk belajar, bukan ajakan beli atau jual saham.</i></p>
 </article>
+
+---
+
+# 1 Lot Itu Berapa? Kenapa Beli Saham Nggak Bisa 1 Lembar?
+
+Pemula sering bingung pas pertama buka aplikasi saham.
+
+"Harga sahamnya Rp 5.000, berarti saya bisa beli Rp 5.000 aja dong?"
+
+Ternyata nggak bisa. Karena belinya harus **1 lot**.
+
+Yuk bedah pakai bahasa warung.
+
+## 1 Lot Itu Apa?
+
+Bayangin kamu beli telur di warung grosir.
+
+Nggak bisa beli 1 biji, harus beli 1 papan. 1 papan isinya 30 biji.
+
+Di saham Indonesia sama:
+**1 lot = 100 lembar saham**
+
+Jadi kalau harga 1 lembarnya Rp 5.000, maka:
