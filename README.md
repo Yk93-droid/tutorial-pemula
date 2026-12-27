@@ -459,3 +459,56 @@ Di saham Indonesia sama:
 **1 lot = 100 lembar saham**
 
 Jadi kalau harga 1 lembarnya Rp 5.000, maka:
+
+Itu modal minimal buat beli saham itu.
+
+## Contoh Biar Nggak Salah Hitung
+
+**Saham A harganya Rp 100**
+1 lot = 100 x Rp 100 = Rp 10.000
+Ini murah, pemula bisa mulai dari sini.
+
+**Saham B harganya Rp 10.000**
+1 lot = 100 x Rp 10.000 = Rp 1.000.000
+Kelihatannya cuma 10 ribu, padahal butuh 1 juta.
+
+Makanya jangan cuma lihat harga per lembar. Lihat harga per lot-nya.
+
+## 3 Kesalahan Pemula Soal Lot
+
+**1. Saham Murah = Pasti Bagus**
+SALAH. Harga Rp 100 belum tentu murah. Bisa aja perusahaannya lagi jelek, makanya harganya jatuh ke 100.
+
+**2. Saham Mahal = Nggak Bisa Dibeli Pemula**
+SALAH juga. Mahal per lembar bukan berarti jelek. Bisa aja perusahaannya memang bagus dan untung terus.
+
+**3. Beli Banyak Lot Biar Cepat Kaya**
+BAHAYA. Kalau harganya turun, ruginya juga dikali banyak lot. Pemula mulai dari 1 lot dulu buat belajar rasanya.
+
+## Rumus Belajarnet Sebelum Beli
+
+Hitung dulu 3 ini:
+
+1. Harga per lembar berapa?
+2. Dikali 100, jadi berapa per lot?
+3. Kalau turun 10%, saya rugi berapa rupiah? Saya ikhlas nggak?
+
+Kalau pertanyaan ke-3 aja udah bikin panik, berarti lot-nya kebanyakan.
+
+> Aturan Belajarnet: Bukan soal berapa lot yang kamu punya, tapi kamu paham nggak apa yang kamu beli.
+
+## Latihan Hari Ini
+
+Buka aplikasi saham / IDX, cari 3 saham ini: BBNI, BBCA, TLKM. Lalu hitung:
+- Harga per lembarnya berapa?
+- 1 lot-nya jadi berapa?
+- Mana yang paling masuk sama modal belajarmu?
+
+Tulis di catatanmu.
+
+---
+
+**Sumber:**
+- IDX.co.id - Panduan Investor Pemula
+- Belajarnet - Belajar dari Nol
+- 🌐 https://yk93-droid.github.io/tutorial-pemula/
